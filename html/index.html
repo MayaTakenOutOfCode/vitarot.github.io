@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@700&family=Pirata+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>ViTarot</title>
+</head>
+<body>
+    <div class="app-container">
+        <div class="logo-container">
+            <svg class="fang-logo" width="60" height="38" viewBox="0 0 60 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="30" cy="19" rx="28" ry="18" fill="#1a0a1f" stroke="#e945a6" stroke-width="2"/>
+                <path d="M20 19 Q21 32 25 19 Q27 15 30 19 Q33 15 35 19 Q39 32 40 19" stroke="#fff" stroke-width="2" fill="none"/>
+                <polygon points="25,19 27,19 26,32" fill="#fff" stroke="#e945a6" stroke-width="1"/>
+                <polygon points="35,19 33,19 34,32" fill="#fff" stroke="#e945a6" stroke-width="1"/>
+            </svg>
+            <span class="logo-title">ViTarot</span>
+        </div>
+        <form id="questionForm" onsubmit="return false;">
+            <div class="form-row" id="formRow">
+                <input type="text" id="questionInput" placeholder="Ask your question..." class="question-input" maxlength="100">
+                <div class="side-controls" id="sideControls">
+                    <input type="number" id="howMuchToDraw" min="1" max="10" value="1" class="draw-input">
+                    <button id="drawBtn" class="draw-btn">Reveal Fate</button>
+                </div>
+            </div>
+        </form>
+        <div id="questionDisplay" class="question-display"></div>
+        <div id="cardsContainer" class="cards-container"></div>
+    <button id="drawMoreBtn" class="draw-more-btn draw-more-btn-disabled" disabled>Draw More</button>
+    <button id="resetBtn" class="reset-btn">Reset Reading</button>
+    <footer class="footer">
+        &copy; Vivid Media <span id="footerYear"></span>
+    </footer>
+    </div>
+    
+    <div id="readingsHistory" class="readings-history" style="display:none;"></div>
+    <div id="cardModal" class="card-modal" style="display:none;">
+        <div class="card-modal-content">
+            <span id="closeModal" class="close-modal">&times;</span>
+            <h2 id="modalCardTitle"></h2>
+            <p id="modalCardMeaning"></p>
+        </div>
+    </div>
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
