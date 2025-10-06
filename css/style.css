@@ -366,3 +366,88 @@ body {
     font-weight: 700;
     margin-bottom: 2px;
 }
+
+@media (max-width: 600px) {
+  html, body {
+    min-width: 100vw;
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .app-container {
+    max-width: 98vw;
+    min-height: 98vh;
+    padding: 16px 4vw 16px 4vw;
+    border-radius: 18px;
+    gap: 16px;
+  }
+  .logo-title {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+  }
+  .fang-logo {
+    width: 44px;
+    height: 28px;
+  }
+  .form-row, .form-row.stacked {
+    flex-direction: column !important;
+    gap: 8px;
+    width: 100%;
+    align-items: stretch;
+  }
+  .side-controls {
+    flex-direction: row;
+    gap: 8px;
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .question-input, .draw-input {
+    font-size: 1rem;
+    padding: 10px 12px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    margin-bottom: 6px;
+  }
+  .draw-btn, .draw-more-btn, .reset-btn {
+    font-size: 1rem;
+    padding: 10px 16px;
+    border-radius: 14px;
+    margin-bottom: 6px;
+  }
+  .cards-container {
+    gap: 10px;
+    padding-right: 8px;
+    min-height: 120px;
+    max-width: 98vw;
+    border-radius: 12px;
+  }
+  .cards-container img {
+    width: 48px;
+    height: 76px;
+    border-radius: 8px;
+    flex: 0 1 48px;
+  }
+  .card-modal-content {
+    min-width: 220px;
+    padding: 18px 10px;
+    font-size: 0.98rem;
+    border-radius: 14px;
+  }
+  .footer {
+    font-size: 0.9rem;
+    margin-top: 6px;
+    margin-bottom: 2px;
+  }
+  .readings-history {
+    padding: 10px 6px;
+    font-size: 0.95rem;
+    border-radius: 10px;
+    max-width: 98vw;
+  }
+  .readings-history h2 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+}
